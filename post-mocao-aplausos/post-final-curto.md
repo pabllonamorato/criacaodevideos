@@ -16,9 +16,9 @@ Preciso ser sincero: os últimos meses não têm sido fáceis. Desde julho, o se
 
 Se essa situação continuar, quem mais perde não sou eu. É a família que não tem como buscar tratamento em outro estado.
 
-Estou disposto a dar tudo pelo nosso estado. Mas tudo tem limite, e esse limite não é a minha vontade. É a estrutura: equipe, insumos, leitos de UTI. Peço, com respeito, que os repasses sejam regularizados. Pelas crianças.
+Estou disposto a dar tudo pelo nosso estado. Mas tudo tem limite, e esse limite não é a minha vontade. É a estrutura: equipe, insumos, leitos de UTI.
 
-Enquanto isso, sigo fazendo tudo o que estiver ao meu alcance, mesmo sem receber, para que nenhuma criança pague essa conta.
+Enquanto isso, sigo fazendo tudo o que estiver ao meu alcance, mesmo sem receber. Porque uma criança com cardiopatia não é um número. Tem nome, tem uma mãe segurando a mão dela, tem uma vida inteira pela frente. E nenhuma delas pode pagar essa conta.
 
 E sigo com um sonho: o Time do Coração. Levar cardiologia e cirurgia cardíaca infantil a todo o Tocantins, para que nenhuma mãe precise sair daqui com o filho no colo.
 
