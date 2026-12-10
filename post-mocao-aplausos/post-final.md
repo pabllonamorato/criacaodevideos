@@ -32,3 +32,5 @@ Dr. Pabllo Namorato Barros
 Cirurgião Cardíaco Pediátrico
 CRM-TO 8191 | RQE 3779
 Membro Titular da SBCCV
+
+📷 Fotos: Assessoria do vereador Luciano Santana
