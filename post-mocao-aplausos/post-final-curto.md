@@ -1,0 +1,30 @@
+Hoje, na tribuna da Câmara de Araguaína, recebendo uma Moção de Aplausos, eu só conseguia pensar nas crianças. E em cada mãe que ficou do lado de fora, esperando notícia.
+
+Obrigado ao vereador Luciano Santana pela iniciativa e à Câmara Municipal pelo reconhecimento à cardiologia pediátrica do Tocantins.
+
+Esse quadro tem o meu nome, mas foi construído por muita gente.
+
+À minha família: obrigado por viverem essa missão comigo. Por cada jantar interrompido, cada madrugada no hospital. Esse quadro também é de vocês.
+
+À minha filha: um dia você vai entender por que o papai saía correndo de madrugada.
+
+A cada mãe e a cada pai que me entregou o coração do seu filho: obrigado. Eu sei o tamanho do medo na porta de um centro cirúrgico. Cada criança que vejo crescer é a razão de eu continuar.
+
+À minha equipe, que segue ao meu lado nos dias mais difíceis: essa homenagem é de vocês também.
+
+Preciso ser sincero: os últimos meses não têm sido fáceis. Desde julho, o serviço de cirurgia cardíaca pediátrica não recebe os repasses do Estado do Tocantins. Mesmo assim, não paramos, porque criança com cardiopatia não pode esperar.
+
+Se essa situação continuar, quem mais perde não sou eu. É a família que não tem como buscar tratamento em outro estado.
+
+Estou disposto a dar tudo pelo nosso estado. Mas tudo tem limite, e esse limite não é a minha vontade. É a estrutura: equipe, insumos, leitos de UTI. Peço, com respeito, que os repasses sejam regularizados. Pelas crianças.
+
+Enquanto isso, sigo fazendo tudo o que estiver ao meu alcance, mesmo sem receber, para que nenhuma criança pague essa conta.
+
+E sigo com um sonho: o Time do Coração. Levar cardiologia e cirurgia cardíaca infantil a todo o Tocantins, para que nenhuma mãe precise sair daqui com o filho no colo.
+
+Meu compromisso com cada família tocantinense é um só: entregar o meu melhor, sempre.
+
+Dr. Pabllo Namorato Barros
+Cirurgião Cardíaco Pediátrico | CRM-TO 8191 | RQE 3779
+Membro Titular da SBCCV
+📷 Assessoria do vereador Luciano Santana
