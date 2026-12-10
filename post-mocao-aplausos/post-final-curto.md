@@ -19,6 +19,6 @@ E tenho um sonho: o Time do Coração. Levar cardiologia e cirurgia cardíaca in
 Meu compromisso com cada família tocantinense é um só: entregar o meu melhor, sempre.
 
 Dr. Pabllo Namorato Barros
-Cirurgião Cardíaco Pediátrico | CRM-TO 8191 | RQE 3779
+Cirurgião Cardiovascular | CRM-TO 8191 | RQE 3779
 Membro Titular da SBCCV
 📷 Assessoria do vereador Luciano Santana
