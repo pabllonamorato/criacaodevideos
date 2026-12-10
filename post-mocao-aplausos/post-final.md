@@ -29,4 +29,6 @@ Para cada criança que já passou por nós e para cada uma que ainda vai chegar,
 entregar o meu melhor, sempre.
 
 Dr. Pabllo Namorato Barros
-CRM-TO [número] | RQE [número] ([especialidade registrada])
+Cirurgião Cardíaco Pediátrico
+CRM-TO 8191 | RQE 3779
+Membro Titular da SBCCV
