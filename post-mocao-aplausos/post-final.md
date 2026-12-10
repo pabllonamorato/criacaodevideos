@@ -8,6 +8,8 @@ Esse quadro tem o meu nome. Mas ele foi construído por muita gente.
 
 À minha família: obrigado por aceitarem viver essa missão comigo. Por cada jantar interrompido, cada madrugada no hospital, cada fim de semana em que o telefone tocou e eu precisei sair. Vocês nunca me pediram para escolher entre vocês e essas crianças. Esse quadro também carrega o nome de vocês.
 
+E à minha filha: um dia você vai entender por que o papai saía correndo de madrugada. Era para que outros pais pudessem levar os filhos de volta para casa.
+
 A cada mãe e a cada pai que um dia me entregou o coração do seu filho: obrigado. Eu sei o tamanho do medo que existe na porta de um centro cirúrgico. Eu vejo esse medo no olhar de vocês antes de cada cirurgia. E cada criança que eu vejo crescer é a razão de eu continuar.
 
 À minha equipe, que segue de pé ao meu lado, mesmo nos dias mais difíceis: essa homenagem é de vocês também.
