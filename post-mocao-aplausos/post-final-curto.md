@@ -2,9 +2,9 @@ Hoje, na tribuna da Câmara de Araguaína, recebendo uma Moção de Aplausos, eu
 
 Obrigado ao vereador Luciano Santana pela iniciativa, à Câmara pelo reconhecimento à cardiologia pediátrica do Tocantins e à minha família, por estar comigo neste momento.
 
-Esse quadro tem o meu nome, mas foi construído por muita gente. Por uma equipe que segue firme nos dias mais difíceis. E por cada família que me confiou o coração de um filho.
+Esse quadro tem o meu nome, mas foi construído por muita gente. Por uma equipe que segue firme nos dias mais difíceis. E por cada família que me entregou o coração de um filho.
 
-A vocês, obrigado pela confiança. Eu sei o tamanho do medo na porta de um centro cirúrgico. Cada criança que vejo crescer é a razão de eu continuar.
+A essas famílias, obrigado pela confiança. Eu sei o tamanho do medo na porta de um centro cirúrgico. Cada criança que vejo crescer é a razão de eu continuar.
 
 Preciso ser sincero: os últimos meses não têm sido fáceis. Desde julho, o serviço de cirurgia cardíaca pediátrica não recebe os repasses do Estado do Tocantins. Mesmo assim, não paramos, porque criança com cardiopatia não pode esperar.
 
