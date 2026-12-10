@@ -1,0 +1,32 @@
+Hoje, na tribuna da Câmara de Araguaína, recebendo uma Moção de Aplausos, eu só conseguia pensar nas crianças.
+
+Em cada uma que passou pelas nossas mãos. Em cada mãe que ficou do lado de fora, esperando notícia.
+
+Agradeço ao vereador Luciano Santana pela iniciativa e à Câmara Municipal pelo reconhecimento à cardiologia pediátrica de Araguaína e do Tocantins.
+
+Esse quadro tem o meu nome. Mas ele foi construído por muita gente.
+
+À minha família: obrigado por aceitarem viver essa missão comigo. Por cada jantar interrompido, cada madrugada no hospital, cada fim de semana em que o telefone tocou e eu precisei sair. Vocês nunca me pediram para escolher entre vocês e essas crianças. Esse quadro também carrega o nome de vocês.
+
+A cada mãe e a cada pai que um dia me entregou o coração do seu filho: obrigado. Eu sei o tamanho do medo que existe na porta de um centro cirúrgico. Eu vejo esse medo no olhar de vocês antes de cada cirurgia. E cada criança que voltou para casa é a razão de eu continuar.
+
+À minha equipe, que segue de pé comigo mesmo nos dias mais difíceis: essa homenagem é de vocês também.
+
+E preciso ser sincero com vocês. Os últimos seis meses não têm sido fáceis.
+
+Desde julho, o serviço de cirurgia cardíaca pediátrica não recebe o repasse do Estado. Mesmo assim, não paramos, porque criança com cardiopatia não pode esperar.
+
+Quem mais perde com isso não sou eu. É a criança que precisa de cirurgia e a família que não tem condições de buscar tratamento em outro estado.
+
+Eu estou disposto a dar tudo pelo nosso estado. Mas tudo tem limite. Um serviço de cirurgia cardíaca infantil não se sustenta só com boa vontade: precisa de equipe, de material, de UTI funcionando. Por isso peço, com respeito, que esse repasse seja regularizado. Pelas crianças.
+
+Enquanto isso, nada muda do meu lado. Vou continuar me empenhando ao máximo, como fiz em cada um desses meses, mesmo sem receber. Nenhuma criança vai pagar essa conta.
+
+E porque eu ainda tenho um sonho grande: o Time do Coração. Levar diagnóstico, tratamento e cirurgia cardíaca infantil para todo o Tocantins, do Bico do Papagaio ao sul do estado. Para que nenhuma mãe precise sair daqui com o filho no colo para cuidar do coração dele.
+
+Para cada criança que já passou por nós e para cada uma que ainda vai chegar, o meu compromisso é um só:
+
+entregar o meu melhor, sempre.
+
+Dr. Pabllo Namorato Barros
+CRM-TO [número] | RQE [número]
